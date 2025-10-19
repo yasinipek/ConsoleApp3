@@ -1,10 +1,10 @@
-﻿namespace ConsoleApp3
+namespace ConsoleApp3
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Merhaba2");
+            Console.WriteLine("Merhaba");
         }
     }
 }
